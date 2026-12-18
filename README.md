@@ -32,6 +32,7 @@ Der interaktive Zellbiologie-Atlas für Schule, Studium und Lehre.<br>
 ![MIT](https://img.shields.io/badge/Code-MIT-4c9a6a?style=flat-square)
 ![PDB](https://img.shields.io/badge/PDB--Daten-CC0-518496?style=flat-square)
 ![Offline](https://img.shields.io/badge/Offline-PWA%20%26%20Desktop-518496?style=flat-square)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES%20Modules-172a36?style=flat-square&logo=javascript)](dist/app.js)
 ![Three.js](https://img.shields.io/badge/Three.js-0.180-000000?style=flat-square&logo=threedotjs)
 
 [**Entdecken**](#-drei-perspektiven-auf-das-leben) · [**3D-Studio**](#-das-3d-studio) · [**Screenshots**](#-screenshots) · [**Starten**](#-schnellstart) · [**Desktop**](#-desktop-apps) · [**Technik**](#-technik--qualitätsprüfung)
